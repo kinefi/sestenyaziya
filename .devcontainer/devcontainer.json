@@ -1,7 +1,4 @@
 {
   "image": "mcr.microsoft.com/devcontainers/python:1-3.13-bookworm",
-  "features": {
-    "ghcr.io/astral-sh/uv:latest": {}
-  },
-  "postCreateCommand": "uv sync --all-groups"
+  "postCreateCommand": "curl -LsSf https://astral.sh/uv/install.sh | sh && ~/.local/bin/uv sync --all-groups"
 }
